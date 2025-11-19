@@ -1,0 +1,9 @@
+---
+- name: copy files
+  hosts: all
+  become: yes
+  tasks:
+    - name: install git
+      yum: 
+        name: git
+        state: present

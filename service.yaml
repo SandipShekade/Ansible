@@ -1,0 +1,9 @@
+---
+- name: nginx-deploy
+  hosts: all
+  become: yes
+  tasks:
+    - name: install nginx-deploy
+      yum:
+        name: nginx
+        state: present

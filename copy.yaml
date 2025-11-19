@@ -1,0 +1,11 @@
+---
+- name: copy files
+  hosts: all
+  become: yes
+  tasks:
+    - name: copt test files
+      copy:
+        src: /home/ansadmin/project/filetest1.txt
+        dest: /home/ansadmin/project/
+        mode: '0600'
+        owner: ansadmin
